@@ -1,0 +1,8 @@
+body { margin: 0; font-family: Verdana, sans-serif; background: #eef5f4; color: #12302e; text-align: center; }
+h1, h2 { font-family: Georgia, serif; }
+header { background: #0f5e59; color: white; padding: 24px; }
+nav { background: #f2b632; padding: 12px; }
+nav a { color: #12302e; padding: 8px 16px; text-decoration: none; }
+nav a:hover { background: #12302e; color: white; }
+main { padding: 20px; }
+.box { display: inline-block; width: 200px; margin: 10px; padding: 28px 16px; background: white; border: 2px solid #0f5e59; }

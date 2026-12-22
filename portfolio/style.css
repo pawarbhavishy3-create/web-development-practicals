@@ -1,0 +1,9 @@
+body { margin: 0; font-family: Verdana, sans-serif; line-height: 1.6; background: #eef5f4; color: #12302e; }
+h1, h2 { font-family: Georgia, serif; }
+nav { background: #12302e; padding: 14px; text-align: center; }
+nav a { color: white; margin: 0 10px; display: inline-block; }
+nav a:hover { color: #f2b632; }
+header { background: #0f5e59; color: white; text-align: center; padding: 36px 16px; }
+header img { border: 5px solid #f2b632; }
+section { max-width: 640px; margin: auto; padding: 16px 24px; border-bottom: 2px solid #0f5e59; }
+button { background: #f2b632; border: 0; padding: 10px 20px; cursor: pointer; }

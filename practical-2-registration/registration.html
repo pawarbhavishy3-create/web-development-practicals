@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Student Registration</title>
+</head>
+<body>
+<h1>Student Registration Form</h1>
+<form>
+  <p><label>Name: <input type="text" required></label></p>
+  <p><label>Email: <input type="email" required></label></p>
+  <p><label>Phone: <input type="tel" pattern="[0-9]{10}" title="10 digits" required></label></p>
+  <p><label>Date of birth: <input type="date" required></label></p>
+  <p>Gender:
+    <label><input type="radio" name="gender" required> Male</label>
+    <label><input type="radio" name="gender"> Female</label>
+    <label><input type="radio" name="gender"> Other</label>
+  </p>
+  <p><label>Course:
+    <select required>
+      <option value="">Choose a course</option>
+      <option>B.Tech CSE</option>
+      <option>BCA</option>
+      <option>MCA</option>
+    </select></label></p>
+  <button type="submit">Register</button>
+</form>
+<h2>Students</h2>
+<table border="1" cellpadding="8">
+  <tr><th>Name</th><th>Roll number</th><th>Course</th></tr>
+  <tr><td>Bhavishy Pawar</td><td>01</td><td>B.Tech CSE</td></tr>
+  <tr><td>Neha Verma</td><td>02</td><td>BCA</td></tr>
+  <tr><td>Arjun Singh</td><td>03</td><td>MCA</td></tr>
+</table>
+</body>
+</html>
